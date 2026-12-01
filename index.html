@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="./css/style.css">
+        <script src="./js/script.js" defer></script>
+    </head>
+    <body>
+
+        <div class="game-board"></div>
+            <img src="/images/pista_retro.png" alt="Background" class="background-image">
+            <img src="/images/Titulo.png.png" alt="Título" class="title-image">
+            <img src="/images/carros.png.png" alt="Carros" class="carros">
+            <img src="/images/anthonypixel.png" alt="Anthony Pixel" class="anthony-pixel">
+
+        </div>
+        <audio id="musica">
+            <source src="/musica/trilha.mp3" type="audio/mpeg">
+        </audio>
+       <button class="star-button" onclick="star-button()">
+       <button onclick="window.location.href='fase1.html'">
+          START 
+       </button>
+       <script>
+        function onclick() {
+            let musica = document.getElementById("musica");
+            musica.play();
+        }
+       </script>
+
+
